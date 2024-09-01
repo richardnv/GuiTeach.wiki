@@ -20,7 +20,14 @@ It's original features were:
 1. File I/O:
     - Allow the user to select and open any midi file the adheered to the **Standard MIDI File (SMF)** format as defined by the **MIDI Manufacturers Association (MMA)**. Yes I said MMA...
     - If the selected file contained multiple tracks, the user could select the track to play and visualize.
-3. 
+2. Midi Playback:
+    - Speed
+    - Patch / Voice
+3. Information regarding possible key changes if a large number of notes in the piece fell outside of the range of the guitar based on the current tunning.
+
+In short it was written from the Midi point of view. The calculations were rudimentary and not very well thought out.
+
+In this new attempt I'm focusing on clean code and tight , well designed algorithms. the Midi implementation will be the last part.
 
 ## **Layout**
 > Layout is a way of allowing the user to choose the most comfortable viewing experience.
