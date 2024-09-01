@@ -4,14 +4,17 @@ Author: Richard Martin of Las Vegas, NV
 
 Guiteach is a work in progress, in which I am recreating a project I originally wrote in Visual Basic. The code of which no longer exists.
 
-the original allowed the user to select and play a midi file. But it was not just a midi player, it was also a realistic visualization tool.
+The original allowed the user to select and play a midi file. But it was not just a midi player, it was also a realistic visualization tool.
 It rendered the placement of each note on the guitar neck in real time as the midi file played. 
-
-''' Teaching Tool
-It was also a teaching tool. It made discissions as to where the BEST place on the guitar neck, to play each note. These decisions were based on: 
- previous notes played and notes coming in the future. 
-'''
-
+I used for a short time as teaching tool. It calculated the BEST place on the guitar neck, to play each note. 
+Using 
+  - the previous notes played 
+  - notes to be played next
+  - position of the players fretting hand 
+  - number of usable fingers :p.
+  - number of strings on the instrument
+  - tuning
+  and much more.
 
 It's original features were:
 1. File I/O:
